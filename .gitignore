@@ -1,0 +1,16 @@
+/out/
+/backups/
+__pycache__/
+*.py[cod]
+*.log
+*.bak
+*.tmp
+*.pdb
+*.user
+.env
+.env.*
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

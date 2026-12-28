@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "parallel-mode",
+  "version": "1.2.1",
+  "description": "在 ChatGPT 桌面端输入栏的模型选择器左侧切换本机 Codex 子代理并行档位。",
+  "author": {
+    "name": "本机工具"
+  },
+  "extensions": {
+    "com.openai": {
+      "requires_local_executor": true,
+      "interface": {
+        "displayName": "子代理并行模式",
+        "shortDescription": "点击输入栏中模型选择器左侧的按钮，切换子代理并行档位。",
+        "longDescription": "关闭时恢复 Codex 标准行为。自动档由系统按需分配，强制档尽量用满可用子代理名额。两档上限为 128。更改对本机新建对话生效。插件只能查询状态，只有手动操作界面才会改变档位。",
+        "category": "Productivity",
+        "brandColor": "#117AE4",
+        "logo": "./assets/parallel.png"
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "local-parallel",
+  "interface": {
+    "displayName": "本机工具"
+  },
+  "plugins": [
+    {
+      "name": "parallel-mode",
+      "source": {
+        "source": "local",
+        "path": "./plugins/parallel-mode"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
